@@ -13,6 +13,6 @@ import br.ifsp.contacts.model.Contact;
 public interface ContactRepository extends JpaRepository<Contact, Long> {
     // Podemos adicionar métodos personalizados se necessário.
 	
-	List<Contact> findByNomeContaining(String nome);
+	List<Contact> findByNomeContainingIgnoreCase(String nome);
 
 }
